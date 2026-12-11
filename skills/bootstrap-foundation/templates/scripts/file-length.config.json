@@ -1,0 +1,7 @@
+{
+  "limit": 500,
+  "scanDirs": ["src"],
+  "exts": [".ts", ".tsx", ".js", ".mjs", ".jsx", ".py", ".css"],
+  "skip": ["node_modules", "dist", "build", ".venv"],
+  "files": {}
+}
